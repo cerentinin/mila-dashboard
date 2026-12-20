@@ -1,0 +1,10 @@
+import { readFileSync } from 'node:fs';
+import { analyze, compareWithLastWeek } from '../src/lib/engine.js';
+import { recommend } from '../src/lib/recommend.js';
+const course = JSON.parse(readFileSync(new URL('../src/data/course.json', import.meta.url)));
+const a = analyze(course);
+compareWithLastWeek(course, a);
+const r = recommend(a, course);
+for (const s of r.flagged) console.log(s.tier.padEnd(9), s.displayName.padEnd(24), String(Math.round(s.grade)).padStart(3) + '%', (s.change || '').padEnd(6), '|', s.short.padEnd(18), '|', s.why.padEnd(44), '|', s.action.label);
+console.log('class avg min/wk', Math.round(r.classAvgMinutes), '| handoffs', r.handoffs.map((h) => `${h.lab.ta}: ${h.students.length}`), '| class-wide', r.classWide.map((i) => `${i.item.id} ${Math.round(i.classAvg)}%`), '| next due', r.nextDue.id);
+for (const s of a.students.filter((x) => x.tier !== 'ok')) console.log(s.displayName, 'missing:', s.results.filter((x) => x.state === 'missing').map((x) => x.item.id + (x.dropped ? '(dropped)' : '')).join(','));
