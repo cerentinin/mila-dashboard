@@ -2,8 +2,58 @@
 
 ## Project: Teacher Dashboard — "Who is falling behind?"
 **Role:** AI-Native Product Designer (Take-home Task)
-**AI Tool Used:** Claude (Anthropic) — conversational AI + Claude Code for development
-**Time Tracking:** Started Dec 18, 2026
+**Dates:** 18–20 December 2026 · **Total time:** about 6 h 40 min (over the 6-hour budget; see Time Log)
+
+---
+
+## Tools I used, and for what
+
+| Tool | What I used it for |
+|---|---|
+| **Claude** (this chat) | Everything except the visual design: reading the brief and the data, the grading/risk engine, product discussions, wireframes v1–v12, the React prototype, GitHub and Vercel setup through Claude's browser |
+| **Claude + Figma MCP connector** (a second chat) | I gave it wireframe v12 and visual references; it built the first visual draft directly in Figma |
+| **Figma** | I reworked Claude's draft myself into the final design |
+| **Pinterest** | Visual inspiration (notebook / FigJam feel) |
+| **Figma MCP connector** (this chat) | Claude read the final frame and exported the exact SVGs (arrow, corner folds, icons) into the code |
+| **GitHub, Vercel** | Public repo and hosting |
+
+## 5 key prompts, as I wrote them (Turkish, with translation)
+
+1. **Questioning the stat row** (→ Decision 11, removed it)
+   > "Şimdi zaten yukarıda scroll etmemek istiyoruz kullanıcıyı. Yukarıda critical 3, warning 5, trending down 2, on trend 21. Yani bu çok klasik bir stat row'u ve burada kullanıcı herhangi bir aksiyon alamıyor. Yani bunu görmemize gerek var mı? Bilemedim yani."
+
+   *We don't want the user to scroll. Critical 3, warning 5, trending down 2, on track 21 is a very classic stat row, and the user can't take any action there. Do we even need it?*
+
+2. **Visual hierarchy of actions vs. risk** (→ Decision 17)
+   > "Yani, ben mesela listede bir kişinin critical olmasından daha çok schedule'ı görüyorum, yani, gözüm ona kayıyor. Daha büyükler çünkü, yani. Bunu istemiyorum. Yani, warning'teki birinin action'ı bana critical'daki kişiden daha büyük görünüyor gözüme."
+
+   *In the list I see "Schedule" more than the fact that someone is critical; my eye goes there because the buttons are bigger. A warning student's action looks bigger to me than a critical student.*
+
+3. **Testing against the brief's 15-minute goal** (→ Decision 25, actions mapped to Mila's real levers and the TA hand-off)
+   > "Burada, Mila'nın gerçekten 15 dakikada bu hafta içerisinde ne yapacağını ve kimin fall behind olduğunu anlayabildiğini düşünüyor musun?"
+
+   *Do you really think Mila can understand, in 15 minutes, who is falling behind and what to do this week?*
+
+4. **Accessibility** (→ Decision 27)
+   > "Burada, sadece renklerle kodladık. Renk körü olan insanlar için bu sadece yeşil, kırmızı yeterli bir uyarı olmayabilir. O yüzden küçük bir ikon ekleyebilirsin buraya. Bunu da bence product kararına ekle, önemli bir şey erişilebilirlik açısından."
+
+   *We coded status only with color. For color-blind people, green and red alone may not be enough, so add a small icon. Add this as a product decision; it matters for accessibility.*
+
+5. **Starting the visual design** (second Claude chat with the Figma MCP connector, with wireframe v12 and my reference images attached)
+   > "ekteki wireframe bir öğretmen dashboard'u biraz notebook havası olsun istiyorum ve FigJam görsel dünyası gibi olsun, İstediğim görsel örnekleri ekledim. Kartlar note sticker vs gibi olabilir"
+
+   *The attached wireframe is a teacher dashboard. I want it to feel a bit like a notebook, like FigJam's visual world. I've added the visual examples I want. The cards could be like note stickers.*
+
+More of my prompts, one per wireframe version, are in the "Wireframe evolution" table (Phase 3).
+
+## What I did by hand
+
+- Every product decision and critique in this log: the "falling behind" priorities, removing the stat row and the timeline, the triage widgets, the TA avatar filter, reason-before-action, accessibility icons, showing change since last week. Where AI proposed something, the log says whether I accepted or rejected it
+- Visual inspiration on Pinterest
+- Reworked Claude's first Figma draft in Figma: fewer colors and decorations so status reads first, while keeping it playful
+- Exported and uploaded Mila's photo
+- Caught visual mismatches between the prototype and my Figma design (the "start here" arrow, sticky corners and tilts, the week sticker hidden behind a card)
+- Signed in to GitHub, Google and Vercel myself, entered the verification codes, and installed the Claude GitHub App (only for this repo)
 
 ---
 
@@ -96,7 +146,7 @@
 
 **Decision 10: AI-generated weekly briefing — the "AI-native" element**
 - The task is for an "AI-Native Product Designer" role, but the brief explicitly says NO chatbot/AI-ask feature
-- Instead of a chatbot, the dashboard pre-computes a natural language weekly summary from the data
+- Instead of a chatbot, the dashboard pre-computes a natural language weekly summary from the data (in the prototype the text is generated by rules from the data, not by a language model, because there is no backend; see README)
 - Placed between stat cards and timeline — the first thing Mila reads after the numbers
 - Example: "This week: Focus on Nour — she's been inactive for 5 weeks and will miss A3 and Q7 if not contacted. Ivan needs a 1-on-1 before Q7 (quiz avg 28%). Katarina submitted her last 2 assignments 2 days late — early reminder for A3 recommended."
 - This is "AI-native" because: (1) it synthesizes multiple data signals into actionable prose, (2) it prioritizes by urgency and deadline proximity, (3) it changes every week as deadlines shift — the dashboard never feels stale
@@ -371,10 +421,17 @@ All versions are kept in [`docs/wireframes/`](docs/wireframes/) so the design it
 
 ## Time Log
 
-| Phase | Estimated Time | Actual Time |
-|-------|---------------|-------------|
-| Understanding the problem + defining "falling behind" + UI design & wireframes (v1–v4) | — | ~2 h (combined) |
-| Building prototype | — | — |
-| Deployment | — | — |
-| Documentation | — | — |
-| **Total** | 4-6 hours budget | — |
+Times for the parts I did alone are my estimates; the rest come from the chat timestamps.
+
+| Phase | Time |
+|---|---|
+| Understanding the brief, defining "falling behind", wireframes v1–v4 | ~2 h |
+| Data engine on the real data + wireframes v5–v12 | ~1 h 15 min |
+| Visual inspiration (Pinterest) | ~30 min |
+| Visual design in Figma (with Claude's first draft) | ~1 h 30 min |
+| Building the prototype from Figma + design fixes | ~40 min |
+| GitHub + Vercel | ~30 min |
+| Final checks (laptop widths), README and this log | ~15 min |
+| **Total** | **~6 h 40 min** |
+
+I went over the 6-hour budget, mostly in the wireframe rounds (12 versions). I chose to spend the time there because product thinking weighs the most in the review; the cost was less time left for polish.
