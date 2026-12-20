@@ -4,6 +4,8 @@ A working prototype that helps Mila Novak answer, in about 15 minutes between le
 
 > **Who is falling behind, why, and what should I do about it this week?**
 
+**Live prototype: https://mila-dashboard-eight.vercel.app**
+
 It reads the course export (`src/data/course.json`) directly in the browser. No backend, no login. "Now" is the snapshot time in the data: **Wednesday 28 October 2026, 10:00 (week 8 of 14)**.
 
 - Process log (decisions, prompts, AI mistakes, time): [PROCESS.md](PROCESS.md)

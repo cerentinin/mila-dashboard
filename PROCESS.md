@@ -348,6 +348,14 @@ All versions are kept in [`docs/wireframes/`](docs/wireframes/) so the design it
 - Tested in headless Chrome: search, status filters, TA filter, sorting, show all, tooltips, withdrawn popover, mail links. No console errors. The three action columns end at 692px, inside a 1440×900 laptop screen
 
 
+## Phase 6: Deployment
+
+- I had never used GitHub. AI created the public repo `cerentinin/mila-dashboard` in the browser after I signed in (I did the Google sign-in and 2-step verification myself), and pushed the work as 6 commits in the order it was done. Commit dates are all on the same day: I didn't backdate anything, the order is explained in this file
+- I connected GitHub to Claude and installed the Claude GitHub App myself (only for this repo), so AI could push
+- Vercel: I signed up with GitHub; AI imported the repo (Vite detected automatically) and pressed Deploy. Vercel asked for an email verification code, which I entered myself
+- Live: https://mila-dashboard-eight.vercel.app. Checked that it opens without signing in and that the browser console shows no errors
+
+
 ## Mistakes & Course Corrections
 
 | When | What happened | How I fixed it |
