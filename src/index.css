@@ -118,7 +118,15 @@ nav { display: flex; flex-direction: column; gap: 2px; }
   position: relative; width: 144px; min-height: 144px; background: var(--card); border-radius: 2px;
   padding: 11px 11px 9px; display: flex; flex-direction: column; gap: 2px;
   filter: drop-shadow(0 6px 6px #0000001a) drop-shadow(0 1px 1px #0000000f);
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform .2s ease, filter .2s ease;
 }
+.sticky:hover, .sticky:focus-within {
+  z-index: 3;
+  transform: rotate(0deg) translateY(-4px) scale(1.03);
+  filter: drop-shadow(0 12px 12px #00000024) drop-shadow(0 2px 2px #00000014);
+}
+@media (prefers-reduced-motion: reduce) { .sticky { transition: none; } }
 .tape { position: absolute; top: -7px; left: 48px; width: 46px; height: 14px; }
 .sticky-top { display: flex; justify-content: space-between; align-items: center; }
 .sticky-grade { font-weight: 600; font-size: 20px; line-height: 24px; color: var(--tier); }

@@ -42,7 +42,7 @@ function StickyCard({ s, index, nextDue }) {
   return (
     <article
       className="sticky"
-      style={{ '--card': t.card, '--tier': t.ink, '--strong': t.strong, '--divider': t.divider, '--btn-border': t.btnBorder, transform: `rotate(${TILTS[index % TILTS.length]}deg)` }}
+      style={{ '--card': t.card, '--tier': t.ink, '--strong': t.strong, '--divider': t.divider, '--btn-border': t.btnBorder, '--tilt': `${TILTS[index % TILTS.length]}deg` }}
       aria-label={`${s.displayName}, ${Math.round(s.grade)}%, ${t.label}`}
     >
       <span className="tape" style={{ background: t.tape, transform: `rotate(${TAPE_TILTS[index % TAPE_TILTS.length]}deg)` }} aria-hidden="true" />
