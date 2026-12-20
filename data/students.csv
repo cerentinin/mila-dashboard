@@ -1,0 +1,33 @@
+id,name,email,group_id,status,status_changed_on,enrolled_on,last_active_at
+S001,Ana Jovanović,ana.jovanovic@students.kestrel.example,G1,active,,2026-08-25,2026-10-28T04:22
+S002,Luka Petrović,luka.petrovic@students.kestrel.example,G1,active,,2026-08-18,2026-10-27T11:07
+S003,Emre Yıldız,emre.yildiz@students.kestrel.example,G1,active,,2026-08-12,2026-10-26T17:34
+S004,Sofia Rossi,sofia.rossi@students.kestrel.example,G1,active,,2026-08-12,2026-10-28T04:02
+S005,Mateo García López,mateo.lopez@students.kestrel.example,G1,active,,2026-08-08,2026-10-28T08:56
+S006,Priya Raghunathan,priya.raghunathan@students.kestrel.example,G1,active,,2026-08-25,2026-10-28T05:53
+S007,Jonas Weber,jonas.weber@students.kestrel.example,G1,active,,2026-08-21,2026-10-26T20:15
+S008,Aleksandra Nikolić-Stanković,aleksandra.nikolicstankovic@students.kestrel.example,G1,active,,2026-08-09,2026-10-27T11:15
+S009,Chen Wei,chen.wei@students.kestrel.example,G1,active,,2026-08-09,2026-10-27T14:44
+S010,Nour El-Sayed,nour.elsayed@students.kestrel.example,G1,active,,2026-08-11,2026-10-09T21:37
+S011,Marko Ilić,marko.ilic@students.kestrel.example,G1,active,,2026-08-15,2026-10-27T09:54
+S012,Elif Demir,elif.demir@students.kestrel.example,G1,active,,2026-08-10,2026-10-27T10:01
+S013,Daniel Okafor,daniel.okafor@students.kestrel.example,G1,active,,2026-08-11,2026-10-27T01:38
+S014,Katarina Đorđević,katarina.djordjevic@students.kestrel.example,G1,active,,2026-08-13,2026-10-27T17:21
+S015,Ivan Sokolov,ivan.sokolov@students.kestrel.example,G1,active,,2026-08-10,2026-10-28T00:12
+S016,Hannah Müller,hannah.muller@students.kestrel.example,G1,active,,2026-08-14,2026-10-28T04:57
+S017,Ana Jovanović,ana.jovanovic2@students.kestrel.example,G2,active,,2026-08-21,2026-10-27T22:38
+S018,Stefan Popović,stefan.popovic@students.kestrel.example,G2,active,,2026-08-28,2026-10-27T14:24
+S019,Zeynep Arslan,zeynep.arslan@students.kestrel.example,G2,active,,2026-08-09,2026-10-28T06:06
+S020,Lucas Martin,lucas.martin@students.kestrel.example,G2,active,,2026-08-26,2026-10-26T17:09
+S021,Maria Konstantinidou,maria.konstantinidou@students.kestrel.example,G2,active,,2026-08-25,2026-10-27T22:19
+S022,Arjun Mehta,arjun.mehta@students.kestrel.example,G2,active,,2026-08-19,2026-10-28T04:25
+S023,Nemanja Pavlović,nemanja.pavlovic@students.kestrel.example,G2,withdrawn,2026-10-05,2026-08-25,2026-10-02T16:05
+S024,Yuki Tanaka,yuki.tanaka@students.kestrel.example,G2,active,,2026-08-14,2026-10-28T05:42
+S025,Olena Kovalenko,olena.kovalenko@students.kestrel.example,G2,active,,2026-08-28,2026-10-26T19:22
+S026,Tomás Ferreira,tomas.ferreira@students.kestrel.example,G2,active,,2026-08-13,2026-10-27T11:45
+S027,Milica Radovanović,milica.radovanovic@students.kestrel.example,G2,active,,2026-08-18,2026-10-28T04:10
+S028,Amara Nwosu,amara.nwosu@students.kestrel.example,G2,active,,2026-09-30,2026-10-27T13:49
+S029,Viktor Lindqvist,viktor.lindqvist@students.kestrel.example,G2,active,,2026-08-16,2026-10-27T18:29
+S030,Jelena Marić,jelena.maric@students.kestrel.example,G2,active,,2026-08-20,2026-10-27T18:47
+S031,Omar Haddad,omar.haddad@students.kestrel.example,G2,active,,2026-08-17,2026-10-27T08:19
+S032,Lea Horvat,lea.horvat@students.kestrel.example,G2,active,,2026-08-17,2026-10-26T20:12
