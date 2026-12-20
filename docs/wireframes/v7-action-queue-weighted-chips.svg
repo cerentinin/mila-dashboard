@@ -1,0 +1,352 @@
+<svg viewBox="0 0 1440 1330" xmlns="http://www.w3.org/2000/svg" style="font-family: Inter, -apple-system, sans-serif;">
+<title>Teacher Dashboard Wireframe v6 — real data</title>
+<rect x="0" y="0" width="1440" height="1330" rx="0" fill="#FAFAFA"/>
+<rect x="0" y="0" width="240" height="1330" rx="0" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="24" y="24" width="32" height="32" rx="6" fill="#E0E0E0"/>
+<text x="64" y="45" font-size="14" fill="#333" font-weight="500">Kestrel Polytechnic</text>
+<rect x="16" y="80" width="208" height="36" rx="6" fill="#E8E8E8"/>
+<text x="32" y="103" font-size="13" fill="#333" font-weight="500">Dashboard</text>
+<text x="32" y="143" font-size="13" fill="#999">Gradebook</text>
+<text x="32" y="175" font-size="13" fill="#999">Students</text>
+<text x="32" y="207" font-size="13" fill="#999">Schedule</text>
+<text x="280" y="48" font-size="22" fill="#1a1a1a" font-weight="500">Who needs you this week</text>
+<text x="280" y="72" font-size="13" fill="#999">Data Analysis 1 (DA101) · Week 8 of 14 · Wed 28 Oct · 31 active students · 1 withdrawn</text>
+<text x="838" y="72" font-size="13" fill="#1976D2">View</text>
+<circle cx="1268" cy="46" r="14" fill="#E0E0E0"/>
+<text x="1268" y="50" font-size="10" fill="#999" font-weight="500" text-anchor="middle">MN</text>
+<text x="1290" y="51" font-size="13" fill="#999">Mila Novak</text>
+<rect x="280" y="96" width="1120" height="104" rx="8" fill="#F3E8FD" stroke="#D1C4E9" stroke-width="0.5"/>
+<rect x="296" y="108" width="104" height="22" rx="11" fill="#EDE7F6" stroke="#B39DDB" stroke-width="0.5"/>
+<text x="308" y="123" font-size="11" fill="#6A1B9A" font-weight="500">✦ Weekly insight</text>
+<text x="412" y="124" font-size="13" fill="#4A148C" font-weight="500">9 students need attention. A3 and Q7 close Sunday 1 Nov, 23:59.</text>
+<text x="296" y="150" font-size="12" fill="#6A1B9A">Start with Nour (no activity for 18 days) and Ivan (30%, 4 missed items). Both still have A3 and Q7 open.</text>
+<text x="296" y="168" font-size="12" fill="#6A1B9A">Your grading queue: 6 A2 submissions have waited 11 days. Daniel's and Mateo's grades stay incomplete until they're graded.</text>
+<text x="296" y="186" font-size="12" fill="#6A1B9A">Q4 (Probability basics) averaged 43% across the class, against 72–77% on other quizzes. That looks like a topic problem, not a student one.</text>
+<rect x="280" y="212" width="1120" height="64" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="296" y="240" font-size="11" fill="#999" font-weight="500">TIMELINE</text>
+<text x="296" y="256" font-size="10" fill="#BDBDBD">class avg</text>
+<rect x="380" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="402" y="240" font-size="11" fill="#999" text-anchor="middle">Q1</text>
+<text x="402" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">77%</text>
+<rect x="430" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="452" y="240" font-size="11" fill="#999" text-anchor="middle">Q2</text>
+<text x="452" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">76%</text>
+<rect x="480" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="502" y="240" font-size="11" fill="#999" text-anchor="middle">A1</text>
+<text x="502" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">73%</text>
+<rect x="530" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="552" y="240" font-size="11" fill="#999" text-anchor="middle">Q3</text>
+<text x="552" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">74%</text>
+<rect x="580" y="222" width="44" height="44" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="602" y="240" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">Q4</text>
+<text x="602" y="256" font-size="10" fill="#D32F2F" text-anchor="middle">43%</text>
+<rect x="630" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="652" y="240" font-size="11" fill="#999" text-anchor="middle">A2</text>
+<text x="652" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">75%</text>
+<rect x="680" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="702" y="240" font-size="11" fill="#999" text-anchor="middle">Q5</text>
+<text x="702" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">74%</text>
+<rect x="730" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="752" y="240" font-size="11" fill="#999" text-anchor="middle">M1</text>
+<text x="752" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">69%</text>
+<rect x="780" y="222" width="44" height="44" rx="4" fill="#F5F5F5"/>
+<text x="802" y="240" font-size="11" fill="#999" text-anchor="middle">Q6</text>
+<text x="802" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">72%</text>
+<line x1="834" y1="220" x2="834" y2="268" stroke="#E0E0E0"/>
+<rect x="846" y="222" width="72" height="44" rx="4" fill="#FFF3E0" stroke="#FFE082" stroke-width="0.5"/>
+<text x="882" y="240" font-size="11" fill="#E65100" font-weight="500" text-anchor="middle">A3</text>
+<text x="882" y="256" font-size="10" fill="#E65100" text-anchor="middle">Sun 1 Nov</text>
+<rect x="924" y="222" width="72" height="44" rx="4" fill="#FFF3E0" stroke="#FFE082" stroke-width="0.5"/>
+<text x="960" y="240" font-size="11" fill="#E65100" font-weight="500" text-anchor="middle">Q7</text>
+<text x="960" y="256" font-size="10" fill="#E65100" text-anchor="middle">Sun 1 Nov</text>
+<rect x="1002" y="222" width="96" height="44" rx="4" fill="#F5F5F5"/>
+<text x="1050" y="240" font-size="11" fill="#999" text-anchor="middle">M1 make-up</text>
+<text x="1050" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">Wed 4 Nov</text>
+<rect x="1104" y="222" width="64" height="44" rx="4" fill="#F5F5F5"/>
+<text x="1136" y="240" font-size="11" fill="#999" text-anchor="middle">Q8</text>
+<text x="1136" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">Sun 8 Nov</text>
+<rect x="1174" y="222" width="64" height="44" rx="4" fill="#F5F5F5"/>
+<text x="1206" y="240" font-size="11" fill="#999" text-anchor="middle">FP</text>
+<text x="1206" y="256" font-size="10" fill="#BDBDBD" text-anchor="middle">Sun 13 Dec</text>
+<rect x="280" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="280" y="292" width="360" height="4" rx="2" fill="#D32F2F"/>
+<text x="296" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Critical</text>
+<rect x="364.8" y="309" width="24" height="18" rx="9" fill="#FFEBEE"/>
+<text x="376.8" y="322" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">3</text>
+<text x="624" y="322" font-size="11" fill="#999" text-anchor="end">Below the 50% pass mark</text>
+<line x1="280" y1="336" x2="640" y2="336" stroke="#F0F0F0"/>
+<text x="296" y="358" font-size="13" fill="#1a1a1a" font-weight="500">Ivan Sokolov</text>
+<text x="390.8" y="358" font-size="11" fill="#999">· Missed A2 and 3 quizzes</text>
+<text x="624" y="358" font-size="13" fill="#D32F2F" font-weight="500" text-anchor="end">30%</text>
+<rect x="296" y="367" width="129" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="360.5" y="384" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Schedule 1-on-1</text>
+<text x="435" y="384" font-size="11" fill="#999">before Q7 · Sun</text>
+<line x1="296" y1="402" x2="624" y2="402" stroke="#F5F5F5"/>
+<text x="296" y="418" font-size="13" fill="#1a1a1a" font-weight="500">Nour El-Sayed</text>
+<text x="398.2" y="418" font-size="11" fill="#999">· No activity for 18 days</text>
+<text x="624" y="418" font-size="13" fill="#D32F2F" font-weight="500" text-anchor="end">34%</text>
+<rect x="296" y="427" width="94" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="343.0" y="444" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Email Nour</text>
+<text x="400" y="444" font-size="11" fill="#999">A3 and Q7 still open</text>
+<line x1="296" y1="462" x2="624" y2="462" stroke="#F5F5F5"/>
+<text x="296" y="478" font-size="13" fill="#1a1a1a" font-weight="500">Lea Horvat</text>
+<text x="376.0" y="478" font-size="11" fill="#999">· Assignment avg 19%</text>
+<text x="624" y="478" font-size="13" fill="#D32F2F" font-weight="500" text-anchor="end">34%</text>
+<rect x="296" y="487" width="115" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="353.5" y="504" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Offer A3 help</text>
+<text x="421" y="504" font-size="11" fill="#999">due Sun</text>
+<text x="460" y="598" font-size="12" fill="#999" text-anchor="middle">View all in list ↓</text>
+<rect x="660" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="660" y="292" width="360" height="4" rx="2" fill="#F57F17"/>
+<text x="676" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Warning</text>
+<rect x="737.2" y="309" width="24" height="18" rx="9" fill="#FFF8E1"/>
+<text x="749.2" y="322" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">4</text>
+<text x="1004" y="322" font-size="11" fill="#999" text-anchor="end">Passing, but close to the line</text>
+<line x1="660" y1="336" x2="1020" y2="336" stroke="#F0F0F0"/>
+<text x="676" y="358" font-size="13" fill="#1a1a1a" font-weight="500">Ana Jovanović · S017</text>
+<text x="830.0" y="358" font-size="11" fill="#999">· Quiz avg 56%</text>
+<text x="1004" y="358" font-size="13" fill="#F57F17" font-weight="500" text-anchor="end">55%</text>
+<rect x="676" y="367" width="80" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="716.0" y="384" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Check in</text>
+<text x="766" y="384" font-size="11" fill="#999">before Q7 · Sun</text>
+<line x1="676" y1="402" x2="1004" y2="402" stroke="#F5F5F5"/>
+<text x="676" y="418" font-size="13" fill="#1a1a1a" font-weight="500">Olena Kovalenko</text>
+<text x="793.0" y="418" font-size="11" fill="#999">· Assignment avg 48%</text>
+<text x="1004" y="418" font-size="13" fill="#F57F17" font-weight="500" text-anchor="end">55%</text>
+<rect x="676" y="427" width="115" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="733.5" y="444" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Offer A3 help</text>
+<text x="801" y="444" font-size="11" fill="#999">due Sun</text>
+<line x1="676" y1="462" x2="1004" y2="462" stroke="#F5F5F5"/>
+<text x="676" y="478" font-size="13" fill="#1a1a1a" font-weight="500">Mateo García López</text>
+<text x="815.2" y="478" font-size="11" fill="#999">· Assignment avg 48%</text>
+<text x="1004" y="478" font-size="13" fill="#F57F17" font-weight="500" text-anchor="end">56%</text>
+<rect x="676" y="487" width="115" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="733.5" y="504" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Offer A3 help</text>
+<text x="801" y="504" font-size="11" fill="#999">due Sun</text>
+<line x1="676" y1="522" x2="1004" y2="522" stroke="#F5F5F5"/>
+<text x="676" y="538" font-size="13" fill="#1a1a1a" font-weight="500">Katarina Đorđević</text>
+<text x="807.8" y="538" font-size="11" fill="#999">· Late on A1 and A2</text>
+<text x="1004" y="538" font-size="13" fill="#F57F17" font-weight="500" text-anchor="end">59%</text>
+<rect x="676" y="547" width="136" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="744.0" y="564" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Send A3 reminder</text>
+<text x="822" y="564" font-size="11" fill="#999">due Sun</text>
+<text x="840" y="598" font-size="12" fill="#999" text-anchor="middle">View all in list ↓</text>
+<rect x="1040" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="1040" y="292" width="360" height="4" rx="2" fill="#1565C0"/>
+<text x="1056" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Trending down</text>
+<rect x="1162.8" y="309" width="24" height="18" rx="9" fill="#E3F2FD"/>
+<text x="1174.8" y="322" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">2</text>
+<text x="1384" y="322" font-size="11" fill="#999" text-anchor="end">Activity halved, scores slipping</text>
+<line x1="1040" y1="336" x2="1400" y2="336" stroke="#F0F0F0"/>
+<text x="1056" y="358" font-size="13" fill="#1a1a1a" font-weight="500">Milica Radovanović</text>
+<text x="1195.2" y="358" font-size="11" fill="#999">· Scores −31 pts recently</text>
+<text x="1384" y="358" font-size="13" fill="#666" font-weight="500" text-anchor="end">63%</text>
+<rect x="1056" y="367" width="80" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="1096.0" y="384" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Check in</text>
+<text x="1146" y="384" font-size="11" fill="#999">before Q7 · Sun</text>
+<line x1="1056" y1="402" x2="1384" y2="402" stroke="#F5F5F5"/>
+<text x="1056" y="418" font-size="13" fill="#1a1a1a" font-weight="500">Daniel Okafor</text>
+<text x="1158.2" y="418" font-size="11" fill="#999">· Midterm 48%</text>
+<text x="1384" y="418" font-size="13" fill="#666" font-weight="500" text-anchor="end">71%</text>
+<rect x="1056" y="427" width="80" height="26" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="0.5"/>
+<text x="1096.0" y="444" font-size="12" fill="#1565C0" font-weight="500" text-anchor="middle">Check in</text>
+<text x="1146" y="444" font-size="11" fill="#999">before Q7 · Sun</text>
+<text x="1220" y="598" font-size="12" fill="#999" text-anchor="middle">View all in list ↓</text>
+<line x1="240" y1="628" x2="1440" y2="628" stroke="#CE93D8" stroke-dasharray="6,4"/>
+<rect x="1236" y="618" width="164" height="20" rx="4" fill="#E1BEE7"/>
+<text x="1246" y="632" font-size="10" fill="#6A1B9A">Above here: no scroll needed</text>
+<text x="280" y="668" font-size="15" fill="#1a1a1a" font-weight="500">All students</text>
+<text x="380" y="668" font-size="13" fill="#999">31</text>
+<rect x="280" y="684" width="260" height="36" rx="6" fill="#fff" stroke="#E0E0E0" stroke-width="1"/>
+<circle cx="300" cy="701" r="6" fill="none" stroke="#BDBDBD" stroke-width="1.5"/>
+<line x1="304" y1="706" x2="309" y2="711" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="318" y="707" font-size="13" fill="#BDBDBD">Search by name or ID</text>
+<rect x="556" y="688" width="66" height="28" rx="14" fill="#333"/>
+<text x="589.0" y="706" font-size="12" fill="#fff" text-anchor="middle">All 31</text>
+<rect x="630" y="688" width="94" height="28" rx="14" fill="#fff" stroke="#FFCDD2" stroke-width="1"/>
+<text x="677.0" y="706" font-size="12" fill="#D32F2F" text-anchor="middle">Critical 3</text>
+<rect x="732" y="688" width="87" height="28" rx="14" fill="#fff" stroke="#FFE082" stroke-width="1"/>
+<text x="775.5" y="706" font-size="12" fill="#F57F17" text-anchor="middle">Warning 4</text>
+<rect x="827" y="688" width="129" height="28" rx="14" fill="#fff" stroke="#90CAF9" stroke-width="1"/>
+<text x="891.5" y="706" font-size="12" fill="#1565C0" text-anchor="middle">Trending down 2</text>
+<rect x="964" y="688" width="101" height="28" rx="14" fill="#fff" stroke="#A5D6A7" stroke-width="1"/>
+<text x="1014.5" y="706" font-size="12" fill="#2E7D32" text-anchor="middle">On track 22</text>
+<line x1="1081" y1="690" x2="1081" y2="714" stroke="#E0E0E0"/>
+<text x="1097" y="707" font-size="12" fill="#999" font-weight="500">TA</text>
+<circle cx="1137" cy="702" r="16" fill="#C5CAE9"/>
+<text x="1137" y="706.8" font-size="13" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<circle cx="1165" cy="702" r="16" fill="#B2DFDB"/>
+<text x="1165" y="706.8" font-size="13" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<rect x="280" y="736" width="1120" height="32" rx="0" fill="#F5F5F5"/>
+<text x="296" y="756" font-size="11" fill="#666" font-weight="500">Student ↕</text>
+<text x="580" y="756" font-size="11" fill="#666" font-weight="500">TA</text>
+<text x="660" y="756" font-size="11" fill="#666" font-weight="500">Grade ↕</text>
+<text x="760" y="756" font-size="11" fill="#666" font-weight="500">Missing work ↕</text>
+<text x="1010" y="756" font-size="11" fill="#666" font-weight="500">Last week ↕</text>
+<text x="1110" y="756" font-size="11" fill="#666" font-weight="500">Status ↕</text>
+<text x="1260" y="756" font-size="11" fill="#666" font-weight="500">Action</text>
+<line x1="280" y1="768" x2="1400" y2="768" stroke="#F0F0F0"/>
+<text x="296" y="792" font-size="13" fill="#1a1a1a">Ivan Sokolov</text>
+<text x="395.2" y="792" font-size="11" fill="#BDBDBD">S015</text>
+<circle cx="590" cy="788" r="10" fill="#C5CAE9"/>
+<text x="590" y="791.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="792" font-size="13" fill="#D32F2F" font-weight="500">30.1%</text>
+<rect x="760" y="778" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="773.0" y="792" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<rect x="790" y="778" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="803.0" y="792" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q4</text>
+<rect x="820" y="778" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="833.0" y="792" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q5</text>
+<text x="863.0" y="792" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="1010" y="792" font-size="13" fill="#999">54 min</text>
+<rect x="1110" y="778" width="63" height="20" rx="4" fill="#FFEBEE"/>
+<text x="1141.5" y="792" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">Critical</text>
+<text x="1260" y="792" font-size="12" fill="#1565C0" font-weight="500">Schedule 1-on-1 →</text>
+<line x1="280" y1="804" x2="1400" y2="804" stroke="#F0F0F0"/>
+<text x="296" y="828" font-size="13" fill="#1a1a1a">Nour El-Sayed</text>
+<text x="402.8" y="828" font-size="11" fill="#BDBDBD">S010</text>
+<circle cx="590" cy="824" r="10" fill="#C5CAE9"/>
+<text x="590" y="827.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="828" font-size="13" fill="#D32F2F" font-weight="500">33.6%</text>
+<rect x="760" y="814" width="26" height="20" rx="4" fill="#D32F2F"/>
+<text x="773.0" y="828" font-size="11" fill="#fff" font-weight="500" text-anchor="middle">M1</text>
+<rect x="790" y="814" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="803.0" y="828" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<rect x="820" y="814" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="833.0" y="828" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q6</text>
+<text x="863.0" y="828" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q5</text>
+<text x="1010" y="828" font-size="13" fill="#D32F2F">0 min</text>
+<rect x="1110" y="814" width="63" height="20" rx="4" fill="#FFEBEE"/>
+<text x="1141.5" y="828" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">Critical</text>
+<text x="1260" y="828" font-size="12" fill="#1565C0" font-weight="500">Email →</text>
+<line x1="280" y1="840" x2="1400" y2="840" stroke="#F0F0F0"/>
+<text x="296" y="864" font-size="13" fill="#1a1a1a">Lea Horvat</text>
+<text x="380.0" y="864" font-size="11" fill="#BDBDBD">S032</text>
+<circle cx="590" cy="860" r="10" fill="#B2DFDB"/>
+<text x="590" y="863.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="864" font-size="13" fill="#D32F2F" font-weight="500">33.9%</text>
+<rect x="760" y="850" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="773.0" y="864" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<text x="803.0" y="864" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q4</text>
+<text x="1010" y="864" font-size="13" fill="#999">29 min</text>
+<rect x="1110" y="850" width="63" height="20" rx="4" fill="#FFEBEE"/>
+<text x="1141.5" y="864" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">Critical</text>
+<text x="1260" y="864" font-size="12" fill="#1565C0" font-weight="500">Offer A3 help →</text>
+<line x1="280" y1="876" x2="1400" y2="876" stroke="#F0F0F0"/>
+<text x="296" y="900" font-size="13" fill="#1a1a1a">Ana Jovanović</text>
+<text x="402.8" y="900" font-size="11" fill="#BDBDBD">S017</text>
+<circle cx="590" cy="896" r="10" fill="#B2DFDB"/>
+<text x="590" y="899.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="900" font-size="13" fill="#F57F17" font-weight="500">55.4%</text>
+<text x="760" y="900" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="900" font-size="13" fill="#999">100 min</text>
+<rect x="1110" y="886" width="57" height="20" rx="4" fill="#FFF8E1"/>
+<text x="1138.5" y="900" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">Warning</text>
+<text x="1260" y="900" font-size="12" fill="#1565C0" font-weight="500">Check in →</text>
+<line x1="280" y1="912" x2="1400" y2="912" stroke="#F0F0F0"/>
+<text x="296" y="936" font-size="13" fill="#1a1a1a">Olena Kovalenko</text>
+<text x="418.0" y="936" font-size="11" fill="#BDBDBD">S025</text>
+<circle cx="590" cy="932" r="10" fill="#B2DFDB"/>
+<text x="590" y="935.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="936" font-size="13" fill="#F57F17" font-weight="500">55.4%</text>
+<text x="760" y="936" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="936" font-size="13" fill="#999">306 min</text>
+<rect x="1110" y="922" width="57" height="20" rx="4" fill="#FFF8E1"/>
+<text x="1138.5" y="936" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">Warning</text>
+<text x="1260" y="936" font-size="12" fill="#1565C0" font-weight="500">Offer A3 help →</text>
+<line x1="280" y1="948" x2="1400" y2="948" stroke="#F0F0F0"/>
+<text x="296" y="972" font-size="13" fill="#1a1a1a">Mateo García López</text>
+<text x="440.79999999999995" y="972" font-size="11" fill="#BDBDBD">S005</text>
+<circle cx="590" cy="968" r="10" fill="#C5CAE9"/>
+<text x="590" y="971.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="972" font-size="13" fill="#F57F17" font-weight="500">56.0%</text>
+<rect x="760" y="958" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="808.5" y="972" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="1010" y="972" font-size="13" fill="#999">317 min</text>
+<rect x="1110" y="958" width="57" height="20" rx="4" fill="#FFF8E1"/>
+<text x="1138.5" y="972" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">Warning</text>
+<text x="1260" y="972" font-size="12" fill="#1565C0" font-weight="500">Offer A3 help →</text>
+<line x1="280" y1="984" x2="1400" y2="984" stroke="#F0F0F0"/>
+<text x="296" y="1008" font-size="13" fill="#1a1a1a">Katarina Đorđević</text>
+<text x="433.2" y="1008" font-size="11" fill="#BDBDBD">S014</text>
+<circle cx="590" cy="1004" r="10" fill="#C5CAE9"/>
+<text x="590" y="1007.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1008" font-size="13" fill="#F57F17" font-weight="500">59.1%</text>
+<text x="773.0" y="1008" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="1010" y="1008" font-size="13" fill="#999">112 min</text>
+<rect x="1110" y="994" width="57" height="20" rx="4" fill="#FFF8E1"/>
+<text x="1138.5" y="1008" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">Warning</text>
+<text x="1260" y="1008" font-size="12" fill="#1565C0" font-weight="500">Send reminder →</text>
+<line x1="280" y1="1020" x2="1400" y2="1020" stroke="#F0F0F0"/>
+<text x="296" y="1044" font-size="13" fill="#1a1a1a">Milica Radovanović</text>
+<text x="440.79999999999995" y="1044" font-size="11" fill="#BDBDBD">S027</text>
+<circle cx="590" cy="1040" r="10" fill="#B2DFDB"/>
+<text x="590" y="1043.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="1044" font-size="13" fill="#666" font-weight="500">63.4%</text>
+<text x="773.0" y="1044" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q5</text>
+<text x="1010" y="1044" font-size="13" fill="#999">39 min</text>
+<rect x="1110" y="1030" width="94" height="20" rx="4" fill="#E3F2FD"/>
+<text x="1157.0" y="1044" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Trending down</text>
+<text x="1260" y="1044" font-size="12" fill="#1565C0" font-weight="500">Check in →</text>
+<line x1="280" y1="1056" x2="1400" y2="1056" stroke="#F0F0F0"/>
+<text x="296" y="1080" font-size="13" fill="#1a1a1a">Daniel Okafor</text>
+<text x="402.8" y="1080" font-size="11" fill="#BDBDBD">S013</text>
+<circle cx="590" cy="1076" r="10" fill="#C5CAE9"/>
+<text x="590" y="1079.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1080" font-size="13" fill="#666" font-weight="500">70.6%</text>
+<text x="773.0" y="1080" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q6</text>
+<rect x="790" y="1066" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="838.5" y="1080" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="1010" y="1080" font-size="13" fill="#999">30 min</text>
+<rect x="1110" y="1066" width="94" height="20" rx="4" fill="#E3F2FD"/>
+<text x="1157.0" y="1080" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Trending down</text>
+<text x="1260" y="1080" font-size="12" fill="#1565C0" font-weight="500">Check in →</text>
+<line x1="280" y1="1092" x2="1400" y2="1092" stroke="#F0F0F0"/>
+<text x="296" y="1116" font-size="13" fill="#1a1a1a">Amara Nwosu</text>
+<text x="387.6" y="1116" font-size="11" fill="#BDBDBD">S028</text>
+<circle cx="590" cy="1112" r="10" fill="#B2DFDB"/>
+<text x="590" y="1115.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="1116" font-size="13" fill="#2E7D32" font-weight="500">73.8%</text>
+<text x="760" y="1116" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="1116" font-size="13" fill="#999">136 min</text>
+<rect x="1110" y="1102" width="63" height="20" rx="4" fill="#E8F5E9"/>
+<text x="1141.5" y="1116" font-size="11" fill="#2E7D32" font-weight="500" text-anchor="middle">On track</text>
+<text x="1260" y="1116" font-size="12" fill="#999">View</text>
+<line x1="280" y1="1128" x2="1400" y2="1128" stroke="#F0F0F0"/>
+<text x="296" y="1152" font-size="13" fill="#1a1a1a">Ana Jovanović</text>
+<text x="402.8" y="1152" font-size="11" fill="#BDBDBD">S001</text>
+<circle cx="590" cy="1148" r="10" fill="#C5CAE9"/>
+<text x="590" y="1151.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1152" font-size="13" fill="#2E7D32" font-weight="500">78.8%</text>
+<text x="760" y="1152" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="1152" font-size="13" fill="#999">122 min</text>
+<rect x="1110" y="1138" width="63" height="20" rx="4" fill="#E8F5E9"/>
+<text x="1141.5" y="1152" font-size="11" fill="#2E7D32" font-weight="500" text-anchor="middle">On track</text>
+<text x="1260" y="1152" font-size="12" fill="#999">View</text>
+<text x="280" y="1194" font-size="11" fill="#999">Missing work, by weight:</text>
+<rect x="420" y="1180" width="26" height="20" rx="4" fill="#D32F2F"/>
+<text x="433.0" y="1194" font-size="11" fill="#fff" font-weight="500" text-anchor="middle">M1</text>
+<text x="452" y="1194" font-size="11" fill="#999">exam 20%</text>
+<rect x="518" y="1180" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="531.0" y="1194" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<text x="550" y="1194" font-size="11" fill="#999">assignment 10%</text>
+<rect x="650" y="1180" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="663.0" y="1194" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q5</text>
+<text x="682" y="1194" font-size="11" fill="#999">quiz 2.9%</text>
+<rect x="752" y="1180" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="800.5" y="1194" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="874.0" y="1194" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="893" y="1194" font-size="11" fill="#999">dropped</text>
+<rect x="1000" y="1174" width="190" height="40" rx="6" fill="#333"/>
+<text x="1012" y="1190" font-size="11" fill="#fff" font-weight="500">Hover a chip: M1 · Midterm</text>
+<text x="1012" y="1205" font-size="10" fill="#ccc">20% of final grade · missed 21 Oct</text>
+<rect x="1196" y="1174" width="204" height="40" rx="6" fill="#333"/>
+<text x="1208" y="1190" font-size="11" fill="#fff" font-weight="500">Hover a status: Why critical</text>
+<text x="1208" y="1205" font-size="10" fill="#ccc">Grade below 50% · 2 missed items</text>
+<line x1="280" y1="1220" x2="1400" y2="1220" stroke="#F0F0F0"/>
+<text x="280" y="1256" font-size="11" fill="#BDBDBD">Sorted by risk, then grade · 20 more on-track students</text>
+<rect x="740" y="1236" width="200" height="32" rx="6" fill="#fff" stroke="#E0E0E0" stroke-width="1"/>
+<text x="840" y="1257" font-size="12" fill="#333" text-anchor="middle">Show all 31 students</text>
+<rect x="280" y="1286" width="1120" height="28" rx="6" fill="#F3E5F5"/>
+<text x="296" y="1304" font-size="11" fill="#6A1B9A">v7: widgets = action queue (action first, no repeated signals, deadline as action context) · list = status register (status loudest, quiet text links) · weighted missing-work chips</text>
+</svg>

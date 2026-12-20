@@ -1,0 +1,242 @@
+<svg viewBox="0 0 1440 1020" xmlns="http://www.w3.org/2000/svg" style="font-family: Inter, -apple-system, sans-serif;">
+  <title>Teacher Dashboard Wireframe v3</title>
+  <desc>No stat row; three triage widgets side by side; All Students with search, separate Status/Group filters, sortable headers</desc>
+
+  <rect width="1440" height="1020" fill="#FAFAFA"/>
+
+  <!-- ===== SIDEBAR ===== -->
+  <rect x="0" y="0" width="240" height="1020" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+  <rect x="24" y="24" width="32" height="32" rx="6" fill="#E0E0E0"/>
+  <text x="64" y="45" font-size="15" font-weight="500" fill="#333">Kestrel Poly</text>
+  <rect x="16" y="80" width="208" height="36" rx="6" fill="#E8E8E8"/>
+  <text x="32" y="103" font-size="13" fill="#333" font-weight="500">Dashboard</text>
+  <text x="32" y="143" font-size="13" fill="#999">Gradebook</text>
+  <text x="32" y="175" font-size="13" fill="#999">Students</text>
+  <text x="32" y="207" font-size="13" fill="#999">Schedule</text>
+
+  <!-- ===== HEADER (withdrawn folded into subtitle) ===== -->
+  <text x="280" y="48" font-size="22" font-weight="500" fill="#1a1a1a">Introduction to statistics</text>
+  <text x="280" y="72" font-size="13" fill="#999">Week 8 of 14 · Wed, Oct 28 · 31 active students · 1 withdrawn</text>
+  <text x="682" y="72" font-size="13" fill="#1976D2">View</text>
+  <circle cx="1268" cy="46" r="14" fill="#E0E0E0"/>
+  <text x="1260" y="50" font-size="10" font-weight="500" fill="#999">MN</text>
+  <text x="1290" y="51" font-size="13" fill="#999">Mila Novak</text>
+
+  <!-- ===== AI WEEKLY BRIEFING (carries the counts) ===== -->
+  <rect x="280" y="96" width="1120" height="88" rx="8" fill="#F3E8FD" stroke="#D1C4E9" stroke-width="0.5"/>
+  <rect x="296" y="108" width="104" height="22" rx="11" fill="#EDE7F6" stroke="#B39DDB" stroke-width="0.5"/>
+  <text x="308" y="123" font-size="11" font-weight="500" fill="#6A1B9A">✦ Weekly insight</text>
+  <text x="412" y="124" font-size="13" font-weight="500" fill="#4A148C">10 students need attention, 21 on track. A3 and Q7 are due Thursday.</text>
+  <text x="296" y="150" font-size="12" fill="#6A1B9A">Start with Nour: inactive for 5 weeks, she will miss A3 and Q7 unless contacted. Ivan needs a 1-on-1 before Q7 (quiz avg 28%).</text>
+  <text x="296" y="168" font-size="12" fill="#6A1B9A">Katarina's last 2 assignments were 2 days late, so an early A3 reminder is recommended.</text>
+
+  <!-- ===== TIMELINE ===== -->
+  <rect x="280" y="196" width="1120" height="52" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="296" y="226" font-size="11" font-weight="500" fill="#999">TIMELINE</text>
+  <g font-size="11" fill="#BDBDBD" text-anchor="middle">
+    <rect x="380" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="400" y="226">Q1</text>
+    <rect x="428" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="448" y="226">Q2</text>
+    <rect x="476" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="496" y="226">A1</text>
+    <rect x="524" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="544" y="226">Q3</text>
+    <rect x="572" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="592" y="226">Q4</text>
+    <rect x="620" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="640" y="226">A2</text>
+    <rect x="668" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="688" y="226">Q5</text>
+    <rect x="716" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="736" y="226">M1</text>
+    <rect x="764" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/><text x="784" y="226">Q6</text>
+  </g>
+  <circle cx="510" cy="210" r="4" fill="#F57F17"/>
+  <circle cx="606" cy="210" r="4" fill="#D32F2F"/>
+  <circle cx="654" cy="210" r="4" fill="#D32F2F"/>
+  <circle cx="702" cy="210" r="4" fill="#F57F17"/>
+  <circle cx="750" cy="210" r="4" fill="#D32F2F"/>
+  <circle cx="798" cy="210" r="4" fill="#F57F17"/>
+  <line x1="820" y1="206" x2="820" y2="240" stroke="#E0E0E0"/>
+  <rect x="836" y="208" width="72" height="28" rx="4" fill="#FFF3E0" stroke="#FFE082" stroke-width="0.5"/>
+  <text x="872" y="226" font-size="11" fill="#E65100" text-anchor="middle">A3 · Thu</text>
+  <rect x="916" y="208" width="72" height="28" rx="4" fill="#FFF3E0" stroke="#FFE082" stroke-width="0.5"/>
+  <text x="952" y="226" font-size="11" fill="#E65100" text-anchor="middle">Q7 · Thu</text>
+  <rect x="996" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/>
+  <text x="1016" y="226" font-size="11" fill="#999" text-anchor="middle">Q8</text>
+  <rect x="1044" y="208" width="40" height="28" rx="4" fill="#F5F5F5"/>
+  <text x="1064" y="226" font-size="11" fill="#999" text-anchor="middle">FP</text>
+
+  <!-- ===== THREE TRIAGE WIDGETS (equal height) ===== -->
+  <!-- CRITICAL -->
+  <rect x="280" y="264" width="360" height="356" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+  <rect x="280" y="264" width="360" height="4" rx="2" fill="#D32F2F"/>
+  <text x="296" y="294" font-size="13" font-weight="500" fill="#1a1a1a">Critical</text>
+  <rect x="354" y="281" width="24" height="18" rx="9" fill="#FFEBEE"/>
+  <text x="366" y="294" font-size="11" font-weight="500" fill="#D32F2F" text-anchor="middle">3</text>
+  <text x="624" y="294" font-size="11" fill="#999" text-anchor="end">Failing now</text>
+  <line x1="280" y1="308" x2="640" y2="308" stroke="#F0F0F0"/>
+
+  <text x="296" y="332" font-size="13" font-weight="500" fill="#1a1a1a">Nour El-Sayed</text>
+  <text x="400" y="332" font-size="11" fill="#999">· 5 wks inactive</text>
+  <text x="624" y="332" font-size="13" font-weight="500" fill="#D32F2F" text-anchor="end">34%</text>
+  <text x="296" y="352" font-size="12" fill="#1565C0">Contact: will miss A3 and Q7</text>
+  <line x1="296" y1="368" x2="624" y2="368" stroke="#F5F5F5"/>
+
+  <text x="296" y="392" font-size="13" font-weight="500" fill="#1a1a1a">Ivan Sokolov</text>
+  <text x="386" y="392" font-size="11" fill="#999">· 22% of grade at risk</text>
+  <text x="624" y="392" font-size="13" font-weight="500" fill="#D32F2F" text-anchor="end">30%</text>
+  <text x="296" y="412" font-size="12" fill="#1565C0">Schedule 1-on-1 before Q7</text>
+  <line x1="296" y1="428" x2="624" y2="428" stroke="#F5F5F5"/>
+
+  <text x="296" y="452" font-size="13" font-weight="500" fill="#1a1a1a">Lea Horvat</text>
+  <text x="372" y="452" font-size="11" fill="#999">· Assignment avg 19%</text>
+  <text x="624" y="452" font-size="13" font-weight="500" fill="#D32F2F" text-anchor="end">34%</text>
+  <text x="296" y="472" font-size="12" fill="#1565C0">Remind about A3 (due Thu)</text>
+
+  <text x="460" y="604" font-size="12" fill="#999" text-anchor="middle">View all in list ↓</text>
+
+  <!-- WARNING -->
+  <rect x="660" y="264" width="360" height="356" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+  <rect x="660" y="264" width="360" height="4" rx="2" fill="#F57F17"/>
+  <text x="676" y="294" font-size="13" font-weight="500" fill="#1a1a1a">Warning</text>
+  <rect x="738" y="281" width="24" height="18" rx="9" fill="#FFF8E1"/>
+  <text x="750" y="294" font-size="11" font-weight="500" fill="#F57F17" text-anchor="middle">5</text>
+  <text x="1004" y="294" font-size="11" fill="#999" text-anchor="end">Close to the line</text>
+  <line x1="660" y1="308" x2="1020" y2="308" stroke="#F0F0F0"/>
+
+  <text x="676" y="332" font-size="13" font-weight="500" fill="#1a1a1a">Katarina Djordjevic</text>
+  <text x="808" y="332" font-size="11" fill="#999">· Late pattern</text>
+  <text x="1004" y="332" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">59%</text>
+  <text x="676" y="352" font-size="12" fill="#1565C0">Early reminder for A3</text>
+  <line x1="676" y1="368" x2="1004" y2="368" stroke="#F5F5F5"/>
+
+  <text x="676" y="392" font-size="13" font-weight="500" fill="#1a1a1a">Amara Nwosu</text>
+  <text x="766" y="392" font-size="11" fill="#999">· Late enrollment</text>
+  <text x="1004" y="392" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">77%*</text>
+  <text x="676" y="412" font-size="12" fill="#1565C0">Offer Q1–Q2 makeup</text>
+  <line x1="676" y1="428" x2="1004" y2="428" stroke="#F5F5F5"/>
+
+  <text x="676" y="452" font-size="13" font-weight="500" fill="#1a1a1a">Ana Jovanovic</text>
+  <text x="772" y="452" font-size="11" fill="#999">· All categories low</text>
+  <text x="1004" y="452" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">55%</text>
+  <text x="676" y="472" font-size="12" fill="#1565C0">Review before Q7 (quiz avg 48%)</text>
+  <line x1="676" y1="488" x2="1004" y2="488" stroke="#F5F5F5"/>
+
+  <text x="676" y="512" font-size="13" font-weight="500" fill="#1a1a1a">Olena Kovalenko</text>
+  <text x="790" y="512" font-size="11" fill="#999">· Assignment avg 48%</text>
+  <text x="1004" y="512" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">55%</text>
+  <text x="676" y="532" font-size="12" fill="#1565C0">Assignment support for A3</text>
+  <line x1="676" y1="548" x2="1004" y2="548" stroke="#F5F5F5"/>
+
+  <text x="676" y="572" font-size="13" font-weight="500" fill="#1a1a1a">Mateo Garcia Lopez</text>
+  <text x="808" y="572" font-size="11" fill="#999">· Assignment avg 48%</text>
+  <text x="1004" y="572" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">56%</text>
+  <text x="676" y="592" font-size="12" fill="#1565C0">Assignment support for A3</text>
+
+  <!-- TRENDING DOWN -->
+  <rect x="1040" y="264" width="360" height="356" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+  <rect x="1040" y="264" width="360" height="4" rx="2" fill="#1565C0"/>
+  <text x="1056" y="294" font-size="13" font-weight="500" fill="#1a1a1a">Trending down</text>
+  <rect x="1158" y="281" width="24" height="18" rx="9" fill="#E3F2FD"/>
+  <text x="1170" y="294" font-size="11" font-weight="500" fill="#1565C0" text-anchor="middle">2</text>
+  <text x="1384" y="294" font-size="11" fill="#999" text-anchor="end">Passing, but slipping</text>
+  <line x1="1040" y1="308" x2="1400" y2="308" stroke="#F0F0F0"/>
+
+  <text x="1056" y="332" font-size="13" font-weight="500" fill="#1a1a1a">Daniel Okafor</text>
+  <text x="1152" y="332" font-size="11" fill="#999">· Activity −78%</text>
+  <text x="1384" y="332" font-size="13" font-weight="500" fill="#F57F17" text-anchor="end">53%</text>
+  <text x="1056" y="352" font-size="12" fill="#1565C0">Early check-in before Q7</text>
+  <line x1="1056" y1="368" x2="1384" y2="368" stroke="#F5F5F5"/>
+
+  <text x="1056" y="392" font-size="13" font-weight="500" fill="#1a1a1a">Milica Radovanovic</text>
+  <text x="1184" y="392" font-size="11" fill="#999">· Activity −72%</text>
+  <text x="1384" y="392" font-size="13" font-weight="500" fill="#666" text-anchor="end">63%</text>
+  <text x="1056" y="412" font-size="12" fill="#1565C0">Early check-in</text>
+
+  <text x="1220" y="604" font-size="12" fill="#999" text-anchor="middle">View all in list ↓</text>
+
+  <!-- Annotation: row click -->
+  <rect x="1060" y="470" width="320" height="56" rx="6" fill="#E8EAF6" stroke="#7986CB" stroke-dasharray="4,4"/>
+  <text x="1220" y="494" font-size="11" fill="#3F51B5" text-anchor="middle">Click a row → side panel with score</text>
+  <text x="1220" y="511" font-size="11" fill="#3F51B5" text-anchor="middle">breakdown, items, activity history</text>
+
+  <!-- Fold line -->
+  <line x1="240" y1="636" x2="1440" y2="636" stroke="#CE93D8" stroke-dasharray="6,4"/>
+  <rect x="1236" y="626" width="164" height="20" rx="4" fill="#E1BEE7"/>
+  <text x="1246" y="640" font-size="10" fill="#6A1B9A">Above here: no scroll needed</text>
+
+  <!-- ===== ALL STUDENTS ===== -->
+  <text x="280" y="676" font-size="15" font-weight="500" fill="#1a1a1a">All students</text>
+  <text x="380" y="676" font-size="13" fill="#999">31</text>
+
+  <!-- Search -->
+  <rect x="280" y="692" width="320" height="36" rx="6" fill="#fff" stroke="#E0E0E0"/>
+  <circle cx="300" cy="709" r="6" fill="none" stroke="#BDBDBD" stroke-width="1.5"/>
+  <line x1="304" y1="714" x2="309" y2="719" stroke="#BDBDBD" stroke-width="1.5"/>
+  <text x="318" y="715" font-size="13" fill="#BDBDBD">Search by name or ID</text>
+
+  <!-- Status dropdown -->
+  <rect x="612" y="692" width="140" height="36" rx="6" fill="#fff" stroke="#E0E0E0"/>
+  <text x="626" y="715" font-size="13" fill="#999">Status:</text>
+  <text x="676" y="715" font-size="13" fill="#333">All</text>
+  <text x="736" y="715" font-size="11" fill="#999">▾</text>
+
+  <!-- Group dropdown -->
+  <rect x="764" y="692" width="140" height="36" rx="6" fill="#fff" stroke="#E0E0E0"/>
+  <text x="778" y="715" font-size="13" fill="#999">Group:</text>
+  <text x="826" y="715" font-size="13" fill="#333">All</text>
+  <text x="888" y="715" font-size="11" fill="#999">▾</text>
+
+  <!-- Open dropdown preview -->
+  <rect x="764" y="732" width="220" height="96" rx="6" fill="#fff" stroke="#E0E0E0"/>
+  <text x="780" y="756" font-size="12" fill="#333">All groups</text>
+  <text x="780" y="782" font-size="12" fill="#333">G1 · Petar Simić · Tue 14:00</text>
+  <text x="780" y="808" font-size="12" fill="#333">G2 · Selin Aydın · Thu 10:00</text>
+
+  <!-- Table header (sortable) -->
+  <rect x="280" y="744" width="1120" height="32" fill="#F5F5F5"/>
+  <g font-size="11" font-weight="500" fill="#666">
+    <text x="296" y="764">Student ↕</text>
+    <text x="600" y="764">Group</text>
+    <text x="1000" y="764">Grade ↕</text>
+    <text x="1080" y="764">Missing ↕</text>
+    <text x="1160" y="764">Activity ↕</text>
+    <text x="1250" y="764">Status ↕</text>
+  </g>
+
+  <!-- Rows -->
+  <line x1="280" y1="776" x2="1400" y2="776" stroke="#F0F0F0"/>
+  <text x="296" y="800" font-size="13" fill="#1a1a1a">Nour El-Sayed</text>
+  <text x="1000" y="800" font-size="13" font-weight="500" fill="#D32F2F">34%</text>
+  <text x="1080" y="800" font-size="13" fill="#D32F2F">4</text>
+  <text x="1160" y="800" font-size="13" fill="#D32F2F">0 min</text>
+  <rect x="1246" y="786" width="56" height="20" rx="4" fill="#FFEBEE"/>
+  <text x="1274" y="800" font-size="11" fill="#D32F2F" text-anchor="middle">Critical</text>
+
+  <line x1="280" y1="816" x2="1400" y2="816" stroke="#F0F0F0"/>
+  <text x="296" y="840" font-size="13" fill="#1a1a1a">Ivan Sokolov</text>
+  <text x="600" y="840" font-size="13" fill="#999">G1</text>
+  <text x="1000" y="840" font-size="13" font-weight="500" fill="#D32F2F">30%</text>
+  <text x="1080" y="840" font-size="13" fill="#D32F2F">4</text>
+  <text x="1160" y="840" font-size="13" fill="#999">34 min</text>
+  <rect x="1246" y="826" width="56" height="20" rx="4" fill="#FFEBEE"/>
+  <text x="1274" y="840" font-size="11" fill="#D32F2F" text-anchor="middle">Critical</text>
+
+  <line x1="280" y1="856" x2="1400" y2="856" stroke="#F0F0F0"/>
+  <text x="296" y="880" font-size="13" fill="#1a1a1a">Katarina Djordjevic</text>
+  <text x="600" y="880" font-size="13" fill="#999">G1</text>
+  <text x="1000" y="880" font-size="13" font-weight="500" fill="#F57F17">59%</text>
+  <text x="1080" y="880" font-size="13" fill="#999">0</text>
+  <text x="1160" y="880" font-size="13" fill="#999">92 min</text>
+  <rect x="1246" y="866" width="60" height="20" rx="4" fill="#FFF8E1"/>
+  <text x="1276" y="880" font-size="11" fill="#F57F17" text-anchor="middle">Warning</text>
+
+  <line x1="280" y1="896" x2="1400" y2="896" stroke="#F0F0F0"/>
+  <text x="296" y="920" font-size="13" fill="#1a1a1a">Priya Raghunathan</text>
+  <text x="600" y="920" font-size="13" fill="#999">G2</text>
+  <text x="1000" y="920" font-size="13" font-weight="500" fill="#2E7D32">94%</text>
+  <text x="1080" y="920" font-size="13" fill="#999">0</text>
+  <text x="1160" y="920" font-size="13" fill="#999">140 min</text>
+  <rect x="1246" y="906" width="64" height="20" rx="4" fill="#E8F5E9"/>
+  <text x="1278" y="920" font-size="11" fill="#2E7D32" text-anchor="middle">On track</text>
+
+  <text x="280" y="964" font-size="12" fill="#BDBDBD">... 27 more students</text>
+
+  <!-- Design notes -->
+  <rect x="280" y="980" width="1120" height="28" rx="6" fill="#F3E5F5"/>
+  <text x="296" y="998" font-size="11" fill="#6A1B9A">v3: stat row removed (counts live in widget headers + briefing) · 3 equal-height triage widgets · search + separate Status/Group dropdowns · sortable headers</text>
+</svg>

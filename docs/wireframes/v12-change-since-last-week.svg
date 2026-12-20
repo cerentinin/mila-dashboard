@@ -1,0 +1,398 @@
+<svg viewBox="0 0 1440 1250" xmlns="http://www.w3.org/2000/svg" style="font-family: Inter, -apple-system, sans-serif;">
+<title>Teacher Dashboard Wireframe v6 — real data</title>
+<rect x="0" y="0" width="1440" height="1250" rx="0" fill="#FAFAFA"/>
+<rect x="0" y="0" width="240" height="1250" rx="0" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="24" y="24" width="32" height="32" rx="6" fill="#E0E0E0"/>
+<text x="64" y="45" font-size="14" fill="#333" font-weight="500">Kestrel Polytechnic</text>
+<rect x="16" y="80" width="208" height="36" rx="6" fill="#E8E8E8"/>
+<text x="32" y="103" font-size="13" fill="#1a1a1a" font-weight="500">This week</text>
+<rect x="186" y="89" width="28" height="18" rx="9" fill="#FFEBEE"/>
+<text x="200" y="102" font-size="10" fill="#D32F2F" font-weight="500" text-anchor="middle">9</text>
+<text x="32" y="143" font-size="13" fill="#CFCFCF">Gradebook</text>
+<text x="32" y="175" font-size="13" fill="#CFCFCF">Students</text>
+<text x="32" y="207" font-size="13" fill="#CFCFCF">Schedule</text>
+<rect x="100" y="154" width="142" height="24" rx="4" fill="#333"/>
+<text x="110" y="170" font-size="10" fill="#fff">Not part of this prototype</text>
+<text x="280" y="48" font-size="22" fill="#1a1a1a" font-weight="500">Who needs you this week</text>
+<text x="280" y="72" font-size="13" fill="#999">Data Analysis 1 (DA101) · Week 8 of 14 · Wed 28 Oct · 31 active students · 1 withdrawn</text>
+<text x="838" y="72" font-size="13" fill="#1976D2">View</text>
+<circle cx="1268" cy="46" r="14" fill="#E0E0E0"/>
+<text x="1268" y="50" font-size="10" fill="#999" font-weight="500" text-anchor="middle">MN</text>
+<text x="1290" y="51" font-size="13" fill="#999">Mila Novak</text>
+<rect x="280" y="96" width="1120" height="62" rx="8" fill="#fff" stroke="#E6E6E6" stroke-width="0.5"/>
+<rect x="280" y="96" width="3" height="62" rx="0" fill="#9575CD"/>
+<text x="296" y="118" font-size="11" fill="#7E57C2" font-weight="500">✦ Summary</text>
+<text x="380" y="118" font-size="13" fill="#1a1a1a" font-weight="500">9 students need attention. Since last week: 2 new, 1 worse, 1 better; the other 22 are still on track.</text>
+<text x="380" y="140" font-size="12" fill="#777">4 of the 9 are in G2 and Selin's lab is tomorrow · 6 A2 submissions have waited 11 days to be graded · Q4: 43% class average.</text>
+<text x="1384" y="118" font-size="12" fill="#1565C0" font-weight="500" text-anchor="end">Email Selin about the 4 →</text>
+<text x="1384" y="140" font-size="12" fill="#1565C0" font-weight="500" text-anchor="end">Ask TAs to revisit probability →</text>
+<g transform="translate(0,-122)">
+<rect x="280" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="280" y="292" width="360" height="4" rx="2" fill="#D32F2F"/>
+<circle cx="303" cy="318" r="7" fill="#D32F2F"/>
+<text x="303" y="321.85" font-size="10" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="318" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Critical</text>
+<rect x="386.8" y="309" width="24" height="18" rx="9" fill="#FFEBEE"/>
+<text x="398.8" y="322" font-size="11" fill="#D32F2F" font-weight="500" text-anchor="middle">3</text>
+<line x1="280" y1="336" x2="640" y2="336" stroke="#F0F0F0"/>
+<rect x="288" y="338" width="344" height="98" rx="6" fill="#FAFAFC" stroke="#E8E8EE" stroke-width="0.5"/>
+<text x="296" y="360" font-size="13" fill="#D32F2F" font-weight="500">30%</text>
+<circle cx="350" cy="356" r="12" fill="#E8EAF6"/>
+<text x="350" y="360" font-size="10" fill="#3949AB" font-weight="500" text-anchor="middle">IS</text>
+<text x="372" y="360" font-size="13" fill="#1a1a1a" font-weight="500">Ivan Sokolov</text>
+<text x="624" y="360" font-size="11" fill="#BDBDBD" text-anchor="end">▴</text>
+<text x="372" y="384" font-size="12" fill="#555">4 missed</text>
+<rect x="501" y="369" width="123" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="562.5" y="384" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Book office hours</text>
+<text x="372" y="414" font-size="11" fill="#666">Missed A2 and 3 quizzes.</text>
+<text x="372" y="432" font-size="11" fill="#666">Low activity all term: 48 vs 155 min/wk.</text>
+<line x1="296" y1="444" x2="624" y2="444" stroke="#F5F5F5"/>
+<text x="296" y="460" font-size="13" fill="#D32F2F" font-weight="500">34%</text>
+<circle cx="350" cy="456" r="12" fill="#E0F2F1"/>
+<text x="350" y="460" font-size="10" fill="#00796B" font-weight="500" text-anchor="middle">NE</text>
+<text x="372" y="460" font-size="13" fill="#1a1a1a" font-weight="500">Nour El-Sayed</text>
+<rect x="474.9" y="446" width="55" height="17" rx="8.5" fill="#FFEBEE"/>
+<text x="502.4" y="459" font-size="10" fill="#C62828" font-weight="500" text-anchor="middle">Worse ↓</text>
+<text x="624" y="460" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="372" y="484" font-size="12" fill="#555">Inactive 18 days</text>
+<rect x="544" y="469" width="80" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="584.0" y="484" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Email Nour</text>
+<line x1="296" y1="504" x2="624" y2="504" stroke="#F5F5F5"/>
+<text x="296" y="520" font-size="13" fill="#D32F2F" font-weight="500">34%</text>
+<circle cx="350" cy="516" r="12" fill="#FFF3E0"/>
+<text x="350" y="520" font-size="10" fill="#E65100" font-weight="500" text-anchor="middle">LH</text>
+<text x="372" y="520" font-size="13" fill="#1a1a1a" font-weight="500">Lea Horvat</text>
+<text x="624" y="520" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="372" y="544" font-size="12" fill="#555">Low assignments</text>
+<rect x="551" y="529" width="73" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="587.5" y="544" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Ask Selin</text>
+<text x="460" y="598" font-size="12" fill="#BDBDBD" text-anchor="middle">View all in list ↓</text>
+<rect x="660" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="660" y="292" width="360" height="4" rx="2" fill="#F57F17"/>
+<path d="M683 311 L690 323.6 L676 323.6 Z" fill="#F57F17"/>
+<text x="683" y="322.55" font-size="9" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="698" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Warning</text>
+<rect x="759.2" y="309" width="24" height="18" rx="9" fill="#FFF8E1"/>
+<text x="771.2" y="322" font-size="11" fill="#F57F17" font-weight="500" text-anchor="middle">4</text>
+<line x1="660" y1="336" x2="1020" y2="336" stroke="#F0F0F0"/>
+<text x="676" y="360" font-size="13" fill="#F57F17" font-weight="500">55%</text>
+<circle cx="730" cy="356" r="12" fill="#FCE4EC"/>
+<text x="730" y="360" font-size="10" fill="#AD1457" font-weight="500" text-anchor="middle">AJ</text>
+<text x="752" y="360" font-size="13" fill="#1a1a1a" font-weight="500">Ana Jovanović · S017</text>
+<text x="1004" y="360" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="752" y="384" font-size="12" fill="#555">Low quizzes</text>
+<rect x="931" y="369" width="73" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="967.5" y="384" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Ask Selin</text>
+<line x1="676" y1="404" x2="1004" y2="404" stroke="#F5F5F5"/>
+<text x="676" y="420" font-size="13" fill="#F57F17" font-weight="500">55%</text>
+<circle cx="730" cy="416" r="12" fill="#EDE7F6"/>
+<text x="730" y="420" font-size="10" fill="#5E35B1" font-weight="500" text-anchor="middle">OK</text>
+<text x="752" y="420" font-size="13" fill="#1a1a1a" font-weight="500">Olena Kovalenko</text>
+<rect x="869.5" y="406" width="61" height="17" rx="8.5" fill="#E8F5E9"/>
+<text x="900.0" y="419" font-size="10" fill="#2E7D32" font-weight="500" text-anchor="middle">Better ↑</text>
+<text x="1004" y="420" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="752" y="444" font-size="12" fill="#555">Low assignments</text>
+<rect x="931" y="429" width="73" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="967.5" y="444" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Ask Selin</text>
+<line x1="676" y1="464" x2="1004" y2="464" stroke="#F5F5F5"/>
+<text x="676" y="480" font-size="13" fill="#F57F17" font-weight="500">56%</text>
+<circle cx="730" cy="476" r="12" fill="#E3F2FD"/>
+<text x="730" y="480" font-size="10" fill="#1565C0" font-weight="500" text-anchor="middle">ML</text>
+<text x="752" y="480" font-size="13" fill="#1a1a1a" font-weight="500">Mateo García López</text>
+<text x="1004" y="480" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="752" y="504" font-size="12" fill="#555">Low assignments</text>
+<rect x="900" y="489" width="104" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="952.0" y="504" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Email about A3</text>
+<line x1="676" y1="524" x2="1004" y2="524" stroke="#F5F5F5"/>
+<text x="676" y="540" font-size="13" fill="#F57F17" font-weight="500">59%</text>
+<circle cx="730" cy="536" r="12" fill="#E8EAF6"/>
+<text x="730" y="540" font-size="10" fill="#3949AB" font-weight="500" text-anchor="middle">KĐ</text>
+<text x="752" y="540" font-size="13" fill="#1a1a1a" font-weight="500">Katarina Đorđević</text>
+<text x="1004" y="540" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="752" y="564" font-size="12" fill="#555">Late pattern</text>
+<rect x="881" y="549" width="123" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="942.5" y="564" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Email A3 reminder</text>
+<text x="840" y="598" font-size="12" fill="#BDBDBD" text-anchor="middle">View all in list ↓</text>
+<rect x="1040" y="292" width="360" height="320" rx="8" fill="#fff" stroke="#E0E0E0" stroke-width="0.5"/>
+<rect x="1040" y="292" width="360" height="4" rx="2" fill="#1565C0"/>
+<circle cx="1063" cy="318" r="7" fill="#1565C0"/>
+<path d="M1063 314.5 L1063 321.15 M1060.2 318.35 L1063 321.5 L1065.8 318.35" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1078" y="322" font-size="13" fill="#1a1a1a" font-weight="500">Trending down</text>
+<rect x="1184.8" y="309" width="24" height="18" rx="9" fill="#E3F2FD"/>
+<text x="1196.8" y="322" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">2</text>
+<line x1="1040" y1="336" x2="1400" y2="336" stroke="#F0F0F0"/>
+<text x="1056" y="360" font-size="13" fill="#666" font-weight="500">63%</text>
+<circle cx="1110" cy="356" r="12" fill="#E0F2F1"/>
+<text x="1110" y="360" font-size="10" fill="#00796B" font-weight="500" text-anchor="middle">MR</text>
+<text x="1132" y="360" font-size="13" fill="#1a1a1a" font-weight="500">Milica Radovanović</text>
+<rect x="1271.4" y="346" width="30" height="17" rx="8.5" fill="#EDE7F6"/>
+<text x="1286.4" y="359" font-size="10" fill="#5E35B1" font-weight="500" text-anchor="middle">New</text>
+<text x="1384" y="360" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="1132" y="384" font-size="12" fill="#555">Scores dropping</text>
+<rect x="1311" y="369" width="73" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="1347.5" y="384" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Ask Selin</text>
+<line x1="1056" y1="404" x2="1384" y2="404" stroke="#F5F5F5"/>
+<text x="1056" y="420" font-size="13" fill="#666" font-weight="500">71%</text>
+<circle cx="1110" cy="416" r="12" fill="#FFF3E0"/>
+<text x="1110" y="420" font-size="10" fill="#E65100" font-weight="500" text-anchor="middle">DO</text>
+<text x="1132" y="420" font-size="13" fill="#1a1a1a" font-weight="500">Daniel Okafor</text>
+<rect x="1234.9" y="406" width="30" height="17" rx="8.5" fill="#EDE7F6"/>
+<text x="1249.9" y="419" font-size="10" fill="#5E35B1" font-weight="500" text-anchor="middle">New</text>
+<text x="1384" y="420" font-size="11" fill="#BDBDBD" text-anchor="end">▾</text>
+<text x="1132" y="444" font-size="12" fill="#555">Activity dropped</text>
+<rect x="1261" y="429" width="123" height="22" rx="5" fill="#F3F8FE" stroke="#BBDEFB" stroke-width="0.5"/>
+<text x="1322.5" y="444" font-size="11" fill="#1565C0" font-weight="500" text-anchor="middle">Book office hours</text>
+<text x="1220" y="598" font-size="12" fill="#BDBDBD" text-anchor="middle">View all in list ↓</text>
+<g transform="translate(0,0)">
+<line x1="240" y1="628" x2="1440" y2="628" stroke="#CE93D8" stroke-dasharray="6,4"/>
+<rect x="1236" y="618" width="164" height="20" rx="4" fill="#E1BEE7"/>
+<text x="1246" y="632" font-size="10" fill="#6A1B9A">Above here: no scroll needed</text>
+<text x="280" y="668" font-size="15" fill="#1a1a1a" font-weight="500">All students</text>
+<text x="380" y="668" font-size="13" fill="#999">31</text>
+<rect x="280" y="684" width="260" height="36" rx="6" fill="#fff" stroke="#E0E0E0" stroke-width="1"/>
+<circle cx="300" cy="701" r="6" fill="none" stroke="#BDBDBD" stroke-width="1.5"/>
+<line x1="304" y1="706" x2="309" y2="711" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="318" y="707" font-size="13" fill="#BDBDBD">Search by name or ID</text>
+<rect x="556" y="688" width="66" height="28" rx="14" fill="#333"/>
+<text x="589.0" y="706" font-size="12" fill="#fff" text-anchor="middle">All 31</text>
+<rect x="630" y="688" width="110" height="28" rx="14" fill="#fff" stroke="#FFCDD2" stroke-width="1"/>
+<circle cx="646" cy="702" r="6" fill="#D32F2F"/>
+<text x="646" y="705.3" font-size="9" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="658" y="706" font-size="12" fill="#D32F2F">Critical 3</text>
+<rect x="748" y="688" width="103" height="28" rx="14" fill="#fff" stroke="#FFE082" stroke-width="1"/>
+<path d="M764 696 L770 706.8 L758 706.8 Z" fill="#F57F17"/>
+<text x="764" y="705.9" font-size="8" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="776" y="706" font-size="12" fill="#F57F17">Warning 4</text>
+<rect x="859" y="688" width="145" height="28" rx="14" fill="#fff" stroke="#90CAF9" stroke-width="1"/>
+<circle cx="875" cy="702" r="6" fill="#1565C0"/>
+<path d="M875 699.0 L875 704.7 M872.6 702.3 L875 705.0 L877.4 702.3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="887" y="706" font-size="12" fill="#1565C0">Trending down 2</text>
+<rect x="1012" y="688" width="117" height="28" rx="14" fill="#fff" stroke="#A5D6A7" stroke-width="1"/>
+<circle cx="1028" cy="702" r="6" fill="#2E7D32"/>
+<path d="M1025.3 702 L1027.4 704.1 L1031.0 699.9" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1040" y="706" font-size="12" fill="#2E7D32">On track 22</text>
+<line x1="1145" y1="690" x2="1145" y2="714" stroke="#E0E0E0"/>
+<text x="1161" y="707" font-size="12" fill="#999" font-weight="500">TA</text>
+<circle cx="1201" cy="702" r="16" fill="#C5CAE9"/>
+<text x="1201" y="706.8" font-size="13" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<circle cx="1229" cy="702" r="16" fill="#B2DFDB"/>
+<text x="1229" y="706.8" font-size="13" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<rect x="280" y="736" width="1120" height="32" rx="0" fill="#F5F5F5"/>
+<text x="296" y="756" font-size="11" fill="#666" font-weight="500">Student ↕</text>
+<text x="580" y="756" font-size="11" fill="#666" font-weight="500">TA</text>
+<text x="660" y="756" font-size="11" fill="#666" font-weight="500">Grade ↕</text>
+<text x="760" y="756" font-size="11" fill="#666" font-weight="500">Missing work ↕</text>
+<text x="1010" y="756" font-size="11" fill="#666" font-weight="500">Last week ↕</text>
+<text x="1110" y="756" font-size="11" fill="#666" font-weight="500">Status ↕</text>
+<text x="1260" y="756" font-size="11" fill="#666" font-weight="500">Action</text>
+<line x1="280" y1="768" x2="1400" y2="768" stroke="#F0F0F0"/>
+<text x="296" y="792" font-size="13" fill="#1a1a1a">Ivan Sokolov</text>
+<text x="395.2" y="792" font-size="11" fill="#BDBDBD">S015</text>
+<circle cx="590" cy="788" r="10" fill="#C5CAE9"/>
+<text x="590" y="791.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="792" font-size="13" fill="#D32F2F" font-weight="500">30.1%</text>
+<rect x="760" y="778" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="773.0" y="792" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<rect x="790" y="778" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="803.0" y="792" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q4</text>
+<rect x="820" y="778" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="833.0" y="792" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q5</text>
+<text x="863.0" y="792" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="1010" y="792" font-size="13" fill="#999">54 min</text>
+<rect x="1110" y="778" width="79" height="20" rx="4" fill="#FFEBEE"/>
+<circle cx="1121" cy="788" r="5.5" fill="#D32F2F"/>
+<text x="1121" y="791.025" font-size="8" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="792" font-size="11" fill="#D32F2F" font-weight="500">Critical</text>
+<text x="1260" y="792" font-size="12" fill="#1565C0" font-weight="500">Book office hours →</text>
+<line x1="280" y1="804" x2="1400" y2="804" stroke="#F0F0F0"/>
+<text x="296" y="828" font-size="13" fill="#1a1a1a">Nour El-Sayed</text>
+<text x="402.8" y="828" font-size="11" fill="#BDBDBD">S010</text>
+<rect x="437.2" y="814" width="55" height="17" rx="8.5" fill="#FFEBEE"/>
+<text x="464.7" y="827" font-size="10" fill="#C62828" font-weight="500" text-anchor="middle">Worse ↓</text>
+<circle cx="590" cy="824" r="10" fill="#C5CAE9"/>
+<text x="590" y="827.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="828" font-size="13" fill="#D32F2F" font-weight="500">33.6%</text>
+<rect x="760" y="814" width="26" height="20" rx="4" fill="#D32F2F"/>
+<text x="773.0" y="828" font-size="11" fill="#fff" font-weight="500" text-anchor="middle">M1</text>
+<rect x="790" y="814" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="803.0" y="828" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<rect x="820" y="814" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="833.0" y="828" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q6</text>
+<text x="863.0" y="828" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q5</text>
+<text x="1010" y="828" font-size="13" fill="#D32F2F">0 min</text>
+<rect x="1110" y="814" width="79" height="20" rx="4" fill="#FFEBEE"/>
+<circle cx="1121" cy="824" r="5.5" fill="#D32F2F"/>
+<text x="1121" y="827.025" font-size="8" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="828" font-size="11" fill="#D32F2F" font-weight="500">Critical</text>
+<text x="1260" y="828" font-size="12" fill="#1565C0" font-weight="500">Email →</text>
+<line x1="280" y1="840" x2="1400" y2="840" stroke="#F0F0F0"/>
+<text x="296" y="864" font-size="13" fill="#1a1a1a">Lea Horvat</text>
+<text x="380.0" y="864" font-size="11" fill="#BDBDBD">S032</text>
+<circle cx="590" cy="860" r="10" fill="#B2DFDB"/>
+<text x="590" y="863.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="864" font-size="13" fill="#D32F2F" font-weight="500">33.9%</text>
+<rect x="760" y="850" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="773.0" y="864" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<text x="803.0" y="864" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q4</text>
+<text x="1010" y="864" font-size="13" fill="#999">29 min</text>
+<rect x="1110" y="850" width="79" height="20" rx="4" fill="#FFEBEE"/>
+<circle cx="1121" cy="860" r="5.5" fill="#D32F2F"/>
+<text x="1121" y="863.025" font-size="8" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="864" font-size="11" fill="#D32F2F" font-weight="500">Critical</text>
+<text x="1260" y="864" font-size="12" fill="#1565C0" font-weight="500">Ask Selin →</text>
+<line x1="280" y1="876" x2="1400" y2="876" stroke="#F0F0F0"/>
+<text x="296" y="900" font-size="13" fill="#1a1a1a">Ana Jovanović</text>
+<text x="402.8" y="900" font-size="11" fill="#BDBDBD">S017</text>
+<circle cx="590" cy="896" r="10" fill="#B2DFDB"/>
+<text x="590" y="899.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="900" font-size="13" fill="#F57F17" font-weight="500">55.4%</text>
+<text x="760" y="900" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="900" font-size="13" fill="#999">100 min</text>
+<rect x="1110" y="886" width="73" height="20" rx="4" fill="#FFF8E1"/>
+<path d="M1121 890.5 L1126.5 900.4 L1115.5 900.4 Z" fill="#F57F17"/>
+<text x="1121" y="899.575" font-size="7" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="900" font-size="11" fill="#F57F17" font-weight="500">Warning</text>
+<text x="1260" y="900" font-size="12" fill="#1565C0" font-weight="500">Ask Selin →</text>
+<line x1="280" y1="912" x2="1400" y2="912" stroke="#F0F0F0"/>
+<text x="296" y="936" font-size="13" fill="#1a1a1a">Olena Kovalenko</text>
+<text x="418.0" y="936" font-size="11" fill="#BDBDBD">S025</text>
+<rect x="452.4" y="922" width="61" height="17" rx="8.5" fill="#E8F5E9"/>
+<text x="482.9" y="935" font-size="10" fill="#2E7D32" font-weight="500" text-anchor="middle">Better ↑</text>
+<circle cx="590" cy="932" r="10" fill="#B2DFDB"/>
+<text x="590" y="935.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="936" font-size="13" fill="#F57F17" font-weight="500">55.4%</text>
+<text x="760" y="936" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="936" font-size="13" fill="#999">306 min</text>
+<rect x="1110" y="922" width="73" height="20" rx="4" fill="#FFF8E1"/>
+<path d="M1121 926.5 L1126.5 936.4 L1115.5 936.4 Z" fill="#F57F17"/>
+<text x="1121" y="935.575" font-size="7" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="936" font-size="11" fill="#F57F17" font-weight="500">Warning</text>
+<text x="1260" y="936" font-size="12" fill="#1565C0" font-weight="500">Ask Selin →</text>
+<line x1="280" y1="948" x2="1400" y2="948" stroke="#F0F0F0"/>
+<text x="296" y="972" font-size="13" fill="#1a1a1a">Mateo García López</text>
+<text x="440.79999999999995" y="972" font-size="11" fill="#BDBDBD">S005</text>
+<circle cx="590" cy="968" r="10" fill="#C5CAE9"/>
+<text x="590" y="971.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="972" font-size="13" fill="#F57F17" font-weight="500">56.0%</text>
+<rect x="760" y="958" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="808.5" y="972" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="1010" y="972" font-size="13" fill="#999">317 min</text>
+<rect x="1110" y="958" width="73" height="20" rx="4" fill="#FFF8E1"/>
+<path d="M1121 962.5 L1126.5 972.4 L1115.5 972.4 Z" fill="#F57F17"/>
+<text x="1121" y="971.575" font-size="7" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="972" font-size="11" fill="#F57F17" font-weight="500">Warning</text>
+<text x="1260" y="972" font-size="12" fill="#1565C0" font-weight="500">Email →</text>
+<line x1="280" y1="984" x2="1400" y2="984" stroke="#F0F0F0"/>
+<text x="296" y="1008" font-size="13" fill="#1a1a1a">Katarina Đorđević</text>
+<text x="433.2" y="1008" font-size="11" fill="#BDBDBD">S014</text>
+<circle cx="590" cy="1004" r="10" fill="#C5CAE9"/>
+<text x="590" y="1007.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1008" font-size="13" fill="#F57F17" font-weight="500">59.1%</text>
+<text x="773.0" y="1008" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="1010" y="1008" font-size="13" fill="#999">112 min</text>
+<rect x="1110" y="994" width="73" height="20" rx="4" fill="#FFF8E1"/>
+<path d="M1121 998.5 L1126.5 1008.4 L1115.5 1008.4 Z" fill="#F57F17"/>
+<text x="1121" y="1007.575" font-size="7" fill="#fff" font-weight="700" text-anchor="middle">!</text>
+<text x="1131" y="1008" font-size="11" fill="#F57F17" font-weight="500">Warning</text>
+<text x="1260" y="1008" font-size="12" fill="#1565C0" font-weight="500">Email →</text>
+<line x1="280" y1="1020" x2="1400" y2="1020" stroke="#F0F0F0"/>
+<text x="296" y="1044" font-size="13" fill="#1a1a1a">Milica Radovanović</text>
+<text x="440.79999999999995" y="1044" font-size="11" fill="#BDBDBD">S027</text>
+<rect x="475.19999999999993" y="1030" width="30" height="17" rx="8.5" fill="#EDE7F6"/>
+<text x="490.19999999999993" y="1043" font-size="10" fill="#5E35B1" font-weight="500" text-anchor="middle">New</text>
+<circle cx="590" cy="1040" r="10" fill="#B2DFDB"/>
+<text x="590" y="1043.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="1044" font-size="13" fill="#666" font-weight="500">63.4%</text>
+<text x="773.0" y="1044" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q5</text>
+<text x="1010" y="1044" font-size="13" fill="#999">39 min</text>
+<rect x="1110" y="1030" width="110" height="20" rx="4" fill="#E3F2FD"/>
+<circle cx="1121" cy="1040" r="5.5" fill="#1565C0"/>
+<path d="M1121 1037.25 L1121 1042.475 M1118.8 1040.275 L1121 1042.75 L1123.2 1040.275" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1131" y="1044" font-size="11" fill="#1565C0" font-weight="500">Trending down</text>
+<text x="1260" y="1044" font-size="12" fill="#1565C0" font-weight="500">Ask Selin →</text>
+<line x1="280" y1="1056" x2="1400" y2="1056" stroke="#F0F0F0"/>
+<text x="296" y="1080" font-size="13" fill="#1a1a1a">Daniel Okafor</text>
+<text x="402.8" y="1080" font-size="11" fill="#BDBDBD">S013</text>
+<rect x="437.2" y="1066" width="30" height="17" rx="8.5" fill="#EDE7F6"/>
+<text x="452.2" y="1079" font-size="10" fill="#5E35B1" font-weight="500" text-anchor="middle">New</text>
+<circle cx="590" cy="1076" r="10" fill="#C5CAE9"/>
+<text x="590" y="1079.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1080" font-size="13" fill="#666" font-weight="500">70.6%</text>
+<text x="773.0" y="1080" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q6</text>
+<rect x="790" y="1066" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="838.5" y="1080" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="1010" y="1080" font-size="13" fill="#999">30 min</text>
+<rect x="1110" y="1066" width="110" height="20" rx="4" fill="#E3F2FD"/>
+<circle cx="1121" cy="1076" r="5.5" fill="#1565C0"/>
+<path d="M1121 1073.25 L1121 1078.475 M1118.8 1076.275 L1121 1078.75 L1123.2 1076.275" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1131" y="1080" font-size="11" fill="#1565C0" font-weight="500">Trending down</text>
+<text x="1260" y="1080" font-size="12" fill="#1565C0" font-weight="500">Book office hours →</text>
+<line x1="280" y1="1092" x2="1400" y2="1092" stroke="#F0F0F0"/>
+<text x="296" y="1116" font-size="13" fill="#1a1a1a">Amara Nwosu</text>
+<text x="387.6" y="1116" font-size="11" fill="#BDBDBD">S028</text>
+<circle cx="590" cy="1112" r="10" fill="#B2DFDB"/>
+<text x="590" y="1115.0" font-size="8" fill="#00796B" font-weight="500" text-anchor="middle">SA</text>
+<text x="660" y="1116" font-size="13" fill="#2E7D32" font-weight="500">73.8%</text>
+<text x="760" y="1116" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="1116" font-size="13" fill="#999">136 min</text>
+<rect x="1110" y="1102" width="79" height="20" rx="4" fill="#E8F5E9"/>
+<circle cx="1121" cy="1112" r="5.5" fill="#2E7D32"/>
+<path d="M1118.525 1112 L1120.45 1113.925 L1123.75 1110.075" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1131" y="1116" font-size="11" fill="#2E7D32" font-weight="500">On track</text>
+<text x="1260" y="1116" font-size="12" fill="#999">View</text>
+<line x1="280" y1="1128" x2="1400" y2="1128" stroke="#F0F0F0"/>
+<text x="296" y="1152" font-size="13" fill="#1a1a1a">Ana Jovanović</text>
+<text x="402.8" y="1152" font-size="11" fill="#BDBDBD">S001</text>
+<circle cx="590" cy="1148" r="10" fill="#C5CAE9"/>
+<text x="590" y="1151.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1152" font-size="13" fill="#2E7D32" font-weight="500">78.8%</text>
+<text x="760" y="1152" font-size="13" fill="#DDD">—</text>
+<text x="1010" y="1152" font-size="13" fill="#999">122 min</text>
+<rect x="1110" y="1138" width="79" height="20" rx="4" fill="#E8F5E9"/>
+<circle cx="1121" cy="1148" r="5.5" fill="#2E7D32"/>
+<path d="M1118.525 1148 L1120.45 1149.925 L1123.75 1146.075" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1131" y="1152" font-size="11" fill="#2E7D32" font-weight="500">On track</text>
+<text x="1260" y="1152" font-size="12" fill="#999">View</text>
+<line x1="280" y1="1164" x2="1400" y2="1164" stroke="#F0F0F0"/>
+<text x="296" y="1188" font-size="13" fill="#1a1a1a">Aleksandra Nikolić-Stanković</text>
+<text x="516.8" y="1188" font-size="11" fill="#BDBDBD">S008</text>
+<circle cx="590" cy="1184" r="10" fill="#C5CAE9"/>
+<text x="590" y="1187.0" font-size="8" fill="#3949AB" font-weight="500" text-anchor="middle">PS</text>
+<text x="660" y="1188" font-size="13" fill="#2E7D32" font-weight="500">80.3%</text>
+<rect x="760" y="1174" width="206" height="20" rx="4" fill="#F3E5F5" stroke="#CE93D8" stroke-width="0.5"/>
+<text x="863.0" y="1188" font-size="11" fill="#7B1FA2" text-anchor="middle">M1 · excused, make-up Wed 4 Nov</text>
+<text x="1010" y="1188" font-size="13" fill="#999">143 min</text>
+<rect x="1110" y="1174" width="79" height="20" rx="4" fill="#E8F5E9"/>
+<circle cx="1121" cy="1184" r="5.5" fill="#2E7D32"/>
+<path d="M1118.525 1184 L1120.45 1185.925 L1123.75 1182.075" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1131" y="1188" font-size="11" fill="#2E7D32" font-weight="500">On track</text>
+<text x="1260" y="1188" font-size="12" fill="#999">View</text>
+<text x="280" y="1230" font-size="11" fill="#999">Missing work, by weight:</text>
+<rect x="420" y="1216" width="26" height="20" rx="4" fill="#D32F2F"/>
+<text x="433.0" y="1230" font-size="11" fill="#fff" font-weight="500" text-anchor="middle">M1</text>
+<text x="452" y="1230" font-size="11" fill="#999">exam 20%</text>
+<rect x="518" y="1216" width="26" height="20" rx="4" fill="#FFEBEE" stroke="#FFCDD2" stroke-width="0.5"/>
+<text x="531.0" y="1230" font-size="11" fill="#C62828" font-weight="500" text-anchor="middle">A2</text>
+<text x="550" y="1230" font-size="11" fill="#999">assignment 10%</text>
+<rect x="650" y="1216" width="26" height="20" rx="4" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text x="663.0" y="1230" font-size="11" fill="#777" font-weight="500" text-anchor="middle">Q5</text>
+<text x="682" y="1230" font-size="11" fill="#999">quiz 2.9%</text>
+<rect x="752" y="1216" width="97" height="20" rx="4" fill="#fff" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="800.5" y="1230" font-size="11" fill="#999" text-anchor="middle">A2 · ungraded</text>
+<text x="874.0" y="1230" font-size="11" fill="#C8C8C8" text-anchor="middle" text-decoration="line-through">Q1</text>
+<text x="893" y="1230" font-size="11" fill="#999">dropped</text>
+<rect x="1000" y="1210" width="190" height="40" rx="6" fill="#333"/>
+<text x="1012" y="1226" font-size="11" fill="#fff" font-weight="500">Hover a chip: M1 · Midterm</text>
+<text x="1012" y="1241" font-size="10" fill="#ccc">20% of final grade · missed 21 Oct</text>
+<rect x="1196" y="1210" width="204" height="40" rx="6" fill="#333"/>
+<text x="1208" y="1226" font-size="11" fill="#fff" font-weight="500">Hover a status: Why critical</text>
+<text x="1208" y="1241" font-size="10" fill="#ccc">Grade below 50% · 2 missed items</text>
+<line x1="280" y1="1256" x2="1400" y2="1256" stroke="#F0F0F0"/>
+<text x="280" y="1292" font-size="11" fill="#BDBDBD">Sorted by risk, then grade · 19 more on-track students</text>
+<rect x="740" y="1272" width="200" height="32" rx="6" fill="#fff" stroke="#E0E0E0" stroke-width="1"/>
+<text x="840" y="1293" font-size="12" fill="#333" text-anchor="middle">Show all 31 students</text>
+</g>
+</g>
+<rect x="280" y="1206" width="1120" height="28" rx="6" fill="#F3E5F5"/>
+<text x="296" y="1224" font-size="11" fill="#6A1B9A">v12: change since last week (summary + New / Worse / Better tags) · widget rows: reason first, compact action on the right</text>
+</svg>
