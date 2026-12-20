@@ -174,7 +174,7 @@ export default function StudentTable({ analysis, rec, groups }) {
       <div className="table" role="table" aria-label="All students">
         <div className="tr th" role="row">
           {COLUMNS.map((c) => (
-            <div key={c.key} className="td" role="columnheader" style={c.width ? { width: c.width } : { flex: 1 }} aria-sort={sort.key === c.key ? (sort.dir === 1 ? 'ascending' : 'descending') : undefined}>
+            <div key={c.key} className="td" role="columnheader" style={c.key === 'missing' ? { flex: '1 1 252px' } : c.width ? { width: c.width, flexShrink: 0 } : { flex: '1 0 150px' }} aria-sort={sort.key === c.key ? (sort.dir === 1 ? 'ascending' : 'descending') : undefined}>
               {c.sort ? (
                 <button className="sort-button" onClick={() => toggleSort(c.key)}>
                   {c.label} <span aria-hidden="true">{sort.key === c.key ? (sort.dir === 1 ? '↓' : '↑') : '↓'}</span>
@@ -194,29 +194,29 @@ export default function StudentTable({ analysis, rec, groups }) {
           return (
             <Fragment key={s.id}>
               <div className={`tr${isOpen ? ' open' : ''}`} role="row">
-                <div className="td name-cell" role="cell" style={{ width: 236 }}>
+                <div className="td name-cell" role="cell" style={{ width: 236, flexShrink: 0 }}>
                   <button className="name-button" onClick={() => setOpen(isOpen ? null : s.id)} aria-expanded={isOpen}>
                     {s.name}
                   </button>
                   <span className="student-id">{s.id}</span>
                   <ChangeTag change={s.change} compact />
                 </div>
-                <div className="td" role="cell" style={{ width: 52 }}>
+                <div className="td" role="cell" style={{ width: 52, flexShrink: 0 }}>
                   <span className="ta-mini" style={{ background: st.bg, borderColor: st.border, color: st.ink }} title={s.group.ta}>
                     {initials(s.group.ta)}
                   </span>
                 </div>
-                <div className="td grade" role="cell" style={{ width: 84, color: gradeColor }}>{pct(s.grade)}</div>
-                <div className="td" role="cell" style={{ width: 252 }}>
+                <div className="td grade" role="cell" style={{ width: 84, flexShrink: 0, color: gradeColor }}>{pct(s.grade)}</div>
+                <div className="td" role="cell" style={{ flex: '1 1 252px' }}>
                   <MissingCell s={s} itemWeight={itemWeight} events={events} now={now} />
                 </div>
-                <div className="td week" role="cell" style={{ width: 104, color: s.lastWeekMinutes === 0 ? '#d2412b' : undefined }}>
+                <div className="td week" role="cell" style={{ width: 104, flexShrink: 0, color: s.lastWeekMinutes === 0 ? '#d2412b' : undefined }}>
                   {s.lastWeekMinutes} min
                 </div>
-                <div className="td" role="cell" style={{ width: 140 }}>
+                <div className="td" role="cell" style={{ width: 140, flexShrink: 0 }}>
                   <StatusPill s={s} />
                 </div>
-                <div className="td" role="cell" style={{ flex: 1 }}>
+                <div className="td" role="cell" style={{ flex: '1 0 150px' }}>
                   {href ? (
                     <a className="action-pill" href={href}>{s.action.label} →</a>
                   ) : (
